@@ -3,7 +3,11 @@
 What's been happening, newest first. "Done" means written and compiling; nothing has been played in-game yet.
 
 ## 2026-12-13
-- The client is up to **476 of 490** files compiling.
+- **Everything compiles**: 722 of 722 game logic files and 500 of 500 client files.
+- **It links** too, except the pieces we still have to write ourselves: the four support libraries (render, saves, profile, controller) and the audio mixer.
+- Compression moved to standard zlib, keeping the same save format. Online services build in offline mode until the public worlds stage.
+- The menu renderer now drives the graphics chip through the open toolchain.
+- Earlier the same day the client was at 476 of 490.
 - The store, DLC offers, leaderboards and cloud saves are gone, replaced by lightweight offline stand-ins. The menus no longer show those buttons.
 - More of the compatibility layer: system modules, system menu callbacks, language, network status, the clock, atomics and memory stats.
 - Compiling for the first time turned up a few bugs in the new content, and they're fixed.

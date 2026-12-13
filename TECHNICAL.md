@@ -22,11 +22,13 @@ Progress so far:
 | Part | Status |
 |---|---|
 | Toolchain set up and a test program built for RPCS3 | Done (boot test pending) |
-| Game logic (world, blocks, mobs, saving) | **721 / 721** files compile |
-| Client (rendering, menus, audio, network) | **476 / 490** files compile |
-| Linking, rewriting the support libraries, SPU job system | Next |
+| Game logic (world, blocks, mobs, saving) | **722 / 722** files compile |
+| Client (rendering, menus, audio, network) | **500 / 500** files compile |
+| Linking | Everything links except the parts still to be written (below) |
+| Rewriting the four support libraries (render, saves, profile, controller) | Next, starting with the controller one |
+| Own audio mixer, own SPU job system | After that |
 
-The 14 client files left all talk to system services that need a real replacement rather than a quick stand-in: the SPU job scheduler, compression, HTTP, voice chat, matchmaking and the graphics command buffer.
+Compression now uses standard zlib with the same save format. Online services build in offline mode for now. The menu renderer talks to the graphics chip through the open toolchain, and its shaders are read straight from their original compiled form. Until the SPU job system exists, chunk building runs on the main processor, so it's slower than the original for now. That's expected and temporary.
 
 ### Prebuilt middleware
 

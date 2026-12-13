@@ -35,7 +35,7 @@ A mod for Minecraft: Legacy Console Edition on **PlayStation 3**. It's the Legac
 
 ## Already done (not playable yet)
 
-Swimming, elytra, the trident and its four enchantments, fireworks, cod, salmon, tropical fish, pufferfish, dolphins, drowned, sea turtles, phantoms, sorting, the quality-of-life menu, modern textures, per-biome water colours and the 1.13 sounds. See [ROADMAP.md](ROADMAP.md) for the full plan.
+Swimming, elytra, the trident and its four enchantments, fireworks, cod, salmon, tropical fish, pufferfish, dolphins, drowned, sea turtles, phantoms, sorting, the quality-of-life menu, modern textures, per-biome water colours and the 1.13 sounds. See [ROADMAP.md](ROADMAP.md) for the full plan, [DEVLOG.md](DEVLOG.md) for progress and [TECHNICAL.md](TECHNICAL.md) for how it works under the hood.
 
 ## Built to be extended
 

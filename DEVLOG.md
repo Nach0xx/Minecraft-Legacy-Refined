@@ -2,6 +2,12 @@
 
 What's been happening, newest first. "Done" means written and compiling; nothing has been played in-game yet.
 
+## 2026-12-14
+- **Two of the four support libraries are rewritten**: the controller and the profile one. Both follow the original's behaviour: button mapping, deadzones, key repeat and the on-screen keyboard; adding players 2 to 4 from the console's user list, guests and player names. Online-only parts answer as if the console were offline for now.
+- Both pass their own tests on a PC; they can't be tried in-game until all four libraries exist.
+- Missing pieces before the first link: 240 symbols yesterday, 183 now (all render, saves and the audio mixer).
+- Found and fixed early: with the store removed, the game would never have known it was the full version.
+
 ## 2026-12-13
 - **Everything compiles**: 722 of 722 game logic files and 500 of 500 client files.
 - **It links** too, except the pieces we still have to write ourselves: the four support libraries (render, saves, profile, controller) and the audio mixer.

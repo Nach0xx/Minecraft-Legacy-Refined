@@ -25,7 +25,7 @@ Progress so far:
 | Game logic (world, blocks, mobs, saving) | **722 / 722** files compile |
 | Client (rendering, menus, audio, network) | **500 / 500** files compile |
 | Linking | Everything links except the parts still to be written (below) |
-| Rewriting the four support libraries (render, saves, profile, controller) | Next, starting with the controller one |
+| Rewriting the four support libraries (render, saves, profile, controller) | Controller and profile done and tested on PC; saves and render next |
 | Own audio mixer, own SPU job system | After that |
 
 Compression now uses standard zlib with the same save format. Online services build in offline mode for now. The menu renderer talks to the graphics chip through the open toolchain, and its shaders are read straight from their original compiled form. Until the SPU job system exists, chunk building runs on the main processor, so it's slower than the original for now. That's expected and temporary.
